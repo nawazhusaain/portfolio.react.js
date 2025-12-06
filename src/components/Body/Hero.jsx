@@ -14,7 +14,7 @@ function Hero() {
           tools like Figma.
         </p>
         <div>
-          <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+          <a href="/resume.pdf" target="_blank" rel="resuma">
             <button>Download Resume</button>
           </a>
         </div>
