@@ -1,0 +1,52 @@
+.work-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.work-item {
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 24px;
+}
+
+.work-image {
+  width: 245px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.work-content {
+  flex: 1;
+}
+
+.work-title {
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.work-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.work-year {
+  background: #142850;
+  color: #fff;
+  border-radius: 16px;
+  padding: 4px 12px;
+  font-weight: 700;
+}
+
+.work-tag {
+  color: #8695a4;
+}
+
+.work-text {
+  font-size: 16px;
+  color: #21243d;
+}

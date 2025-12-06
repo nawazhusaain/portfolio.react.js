@@ -1,0 +1,59 @@
+  .recent-post {
+  max-width: 1200px;
+  margin:auto; /* Centers the content horizontally */
+  padding: 40px 20px; /* Adds top/bottom padding and left/right spacing */
+  font-family: "Arial", sans-serif;
+}
+
+.recent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.recent-title {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.view-all {
+  font-size: 1em;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.post-card-container {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.post-card {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  flex: 1;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.post-title {
+  font-size: 1.2em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.post-meta {
+  font-size: 0.9em;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.post-description {
+  font-size: 1em;
+  line-height: 1.6;
+  color: #555;
+}

@@ -1,0 +1,25 @@
+.Footer{
+    padding: 4.6rem;
+    background-color: #f9f9f9;
+    text-align: center;
+    color: #333;
+    border-top: 1rem solid #ddd;
+}
+.Social-icons{
+    display: flex;
+    justify-content: center;
+    gap: 15rem;
+    margin-bottom: 10rem;
+}
+.Social-icons a{
+    color: #333;
+    font-size: 1.5rem;
+    transition: color 0.3 ease;
+}
+.Social-icons a:hover{
+    color: #0073e6;
+}
+.Footer p{
+    font-size: 0.9rem;
+    color:#888;
+}
